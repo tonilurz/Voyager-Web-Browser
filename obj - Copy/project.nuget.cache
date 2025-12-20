@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "iVvDU+6sp8o=",
+  "success": true,
+  "projectFilePath": "G:\\UAT Computer Programming Grad\\Voyager\\Voyager\\Voyager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Toni Lurz\\.nuget\\packages\\microsoft.web.webview2\\1.0.3650.58\\microsoft.web.webview2.1.0.3650.58.nupkg.sha512"
+  ],
+  "logs": []
+}
